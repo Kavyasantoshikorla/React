@@ -1,0 +1,32 @@
+.parent{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+}
+.child{
+    width: 300px;
+    display: flex;
+    flex-direction: column;
+    border: 3px solid rgb(16, 16, 16);
+    border-radius: 15px;
+    align-items: center;
+    margin: 20px;
+}
+.logo img{
+    width: 160px;
+    height: 90px;
+    padding: 30px;
+}
+.info{
+    font-size: 24px;
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+}
+.bg-aqua {
+    background-color: aqua;
+}
+.bg-pink{
+    background-color: pink;
+}
