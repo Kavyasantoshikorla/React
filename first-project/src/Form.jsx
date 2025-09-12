@@ -1,0 +1,56 @@
+import React from 'react';
+const FormComponent = () =>{
+    return(
+        <form>
+        <label>First Name: </label>
+        <input type="text"/>
+        <label>Last Name: </label>
+        <input type="text"/>
+        <br></br>
+        <br></br>
+        <label>Date of birth:</label>
+        <input type="date"/>
+        <label>Age: </label>
+        <input type="number"/>
+        <br></br>
+        <br></br>
+        <label>Gender:</label>
+        <select>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+        <label>Email Address: </label>
+        <input type="email" placeholder="Enter email address"/>
+        <br></br>
+        <br></br>
+        <label>Positions Available: </label>
+        <input type="radio" name="Developer"/>
+        <label>Junior Developer</label>
+        <input type="radio" name="Developer"/>
+        <label>Mid-level Developer</label>
+        <input type="radio" name="Developer"/>
+        <label>Senior Developer</label>
+        <br></br>
+        <br></br>
+        <label>Programming Languages: </label>
+        <input type="checkbox"/>
+        <label>Java</label>
+        <input type="checkbox"/>
+        <label>JavaScript</label>
+        <input type="checkbox"/>
+        <label>Python</label>
+        <br></br>
+        <br></br>
+        <label>Password:</label>
+        <input type="password" required minlength="10"/>
+        <label>Confirm Password: </label>
+        <input type="password" minlength="10"/>
+        <br></br>
+        <br></br>
+        <input type="submit"/>
+        <input type="reset"/>
+        </form>
+    )
+}
+export default FormComponent
