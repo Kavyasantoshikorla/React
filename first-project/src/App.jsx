@@ -6,6 +6,8 @@ import Shoe1 from './assets/Shoe1.webp';
 import FunctionComponent from './FunctionComponent'
 import Component1 from './Component1';
 import Component2 from './Component2';
+import Hooks from './Hooks';
+import Image_Upload from './Image_upload';
 // import FormComponent from './Form'
 function App() {
   const [Data, setData] = useState(0)
@@ -13,7 +15,6 @@ function App() {
     setData(Data => Data+1)
     console.log(Data)
   }
-
   // var x = 20;
   return (
     <>
@@ -21,6 +22,7 @@ function App() {
       <button onClick={change}>Click Here</button>
       <h1>Count : {Data}</h1>
       {/* {Data == true ? <Component1/> : <Component2/>} */}
+      <Hooks/>
     </>
   )
 }
